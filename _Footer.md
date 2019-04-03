@@ -1,0 +1,1 @@
+https://wrytin.com/tanzilmahmood/94-percent-of-indias-it-graduates-are-not-fit-for-hiring-tech-mahindra-ceo-jtvvf1rr
